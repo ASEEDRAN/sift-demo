@@ -467,8 +467,7 @@ function mdToHtml(s){
   return s.replace(/^### (.*)$/gm,'<h4 style="margin:6px 0 8px;color:#164a30;font-size:15px">$1</h4>')
     .replace(/\*\*(.*?)\*\*/g,'<b>$1</b>')
     .replace(/`(.*?)`/g,'<code style="background:#e9f3ed;padding:1px 5px;border-radius:4px;font-size:12px">$1</code>')
-    .replace(/
-/g,'<br/>');
+    .replace(/\n/g,'<br/>');
 }
 
 function renderAsk(root){
